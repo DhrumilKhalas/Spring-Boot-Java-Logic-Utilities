@@ -11,7 +11,7 @@ function validatePalindrome() {
 // Function to validate the factorial input
 function validateFactorial() {
     var inputNumber = document.getElementById('inputNumber').value;
-    if (inputNumber === null || inputNumber === "" || inputNumber === undefined || inputNumber <= 0) {
+    if (inputNumber === null || inputNumber === "" || inputNumber === undefined || inputNumber < 0) {
         alert("Please enter a non-negative number for factorial.");
         return false; // Prevent form submission
     }
